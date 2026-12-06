@@ -1,0 +1,215 @@
+{"name": "나인원한남", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 146.5, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 2, "area_m2": 207.0}
+{"name": "나인원한남", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 71.5, "jeonse_median_eok": 75.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 10, "area_m2": 207.0}
+{"name": "나인원한남", "gu": "용산", "claim": "annual_trade_count", "value": 8.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "나인원한남", "gu": "용산", "claim": "units", "value": 341, "grade": "fact", "source": "public_record"}
+{"name": "나인원한남", "gu": "용산", "claim": "built_year", "value": 2019, "grade": "fact", "source": "public_record"}
+{"name": "래미안첼리투스", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 53.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 7, "area_m2": 124.0}
+{"name": "래미안첼리투스", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 46.65, "p75": 54.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 7, "area_m2": 124.0}
+{"name": "래미안첼리투스", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 29.9, "jeonse_median_eok": 23.1, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 29, "area_m2": 124.0}
+{"name": "래미안첼리투스", "gu": "용산", "claim": "annual_trade_count", "value": 7.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "래미안첼리투스", "gu": "용산", "claim": "units", "value": 460, "grade": "fact", "source": "public_record"}
+{"name": "래미안첼리투스", "gu": "용산", "claim": "built_year", "value": 2015, "grade": "fact", "source": "public_record"}
+{"name": "신동아", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 45.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 9, "area_m2": 141.0}
+{"name": "신동아", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 40.0, "p75": 47.5, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 9, "area_m2": 141.0}
+{"name": "신동아", "gu": "용산", "claim": "recent3m_vs_prior9m_median_change_pct", "value": -15.3, "direction": "▼", "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 9, "area_m2": 141.0}
+{"name": "신동아", "gu": "용산", "claim": "position_in_52w_range_pct", "value": 36, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 9, "area_m2": 141.0}
+{"name": "신동아", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 34.5, "jeonse_median_eok": 10.5, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 27, "area_m2": 141.0}
+{"name": "신동아", "gu": "용산", "claim": "annual_trade_count", "value": 26.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "신동아", "gu": "용산", "claim": "units", "value": 226, "grade": "fact", "source": "public_record"}
+{"name": "신동아", "gu": "용산", "claim": "built_year", "value": 1992, "grade": "fact", "source": "public_record"}
+{"name": "LG한강자이", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 44.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 134.0}
+{"name": "LG한강자이", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 25.5, "jeonse_median_eok": 18.5, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 5, "area_m2": 134.0}
+{"name": "LG한강자이", "gu": "용산", "claim": "annual_trade_count", "value": 7.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "LG한강자이", "gu": "용산", "claim": "units", "value": 656, "grade": "fact", "source": "public_record"}
+{"name": "LG한강자이", "gu": "용산", "claim": "built_year", "value": 2003, "grade": "fact", "source": "public_record"}
+{"name": "래미안용산더센트럴(주상복합)", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 43.5, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 135.5}
+{"name": "래미안용산더센트럴(주상복합)", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 22.5, "jeonse_median_eok": 21.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 5, "area_m2": 135.5}
+{"name": "래미안용산더센트럴(주상복합)", "gu": "용산", "claim": "annual_trade_count", "value": 4.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "래미안용산더센트럴(주상복합)", "gu": "용산", "claim": "units", "value": 195, "grade": "fact", "source": "public_record"}
+{"name": "래미안용산더센트럴(주상복합)", "gu": "용산", "claim": "built_year", "value": 2017, "grade": "fact", "source": "public_record"}
+{"name": "한남더힐", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 38.45, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 4, "area_m2": 59.5}
+{"name": "한남더힐", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 19.76, "jeonse_median_eok": 18.69, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 10, "area_m2": 59.5}
+{"name": "한남더힐", "gu": "용산", "claim": "annual_trade_count", "value": 9.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "한남더힐", "gu": "용산", "claim": "units", "value": 600, "grade": "fact", "source": "public_record"}
+{"name": "한남더힐", "gu": "용산", "claim": "built_year", "value": 2011, "grade": "fact", "source": "public_record"}
+{"name": "반도", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 36.3, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 136.0}
+{"name": "반도", "gu": "용산", "claim": "annual_trade_count", "value": 5.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "반도", "gu": "용산", "claim": "units", "value": 192, "grade": "fact", "source": "public_record"}
+{"name": "반도", "gu": "용산", "claim": "built_year", "value": 1977, "grade": "fact", "source": "public_record"}
+{"name": "센트럴파크(주상복합)", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 35.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 13, "area_m2": 103.0}
+{"name": "센트럴파크(주상복합)", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 34.5, "p75": 35.9, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 13, "area_m2": 103.0}
+{"name": "센트럴파크(주상복합)", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 17.3, "jeonse_median_eok": 17.7, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 27, "area_m2": 103.0}
+{"name": "센트럴파크(주상복합)", "gu": "용산", "claim": "annual_trade_count", "value": 46.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "센트럴파크(주상복합)", "gu": "용산", "claim": "units", "value": 1140, "grade": "fact", "source": "public_record"}
+{"name": "센트럴파크(주상복합)", "gu": "용산", "claim": "built_year", "value": 2020, "grade": "fact", "source": "public_record"}
+{"name": "현대맨숀", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 31.75, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 4, "area_m2": 121.5}
+{"name": "현대맨숀", "gu": "용산", "claim": "annual_trade_count", "value": 14.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "현대맨숀", "gu": "용산", "claim": "units", "value": 653, "grade": "fact", "source": "public_record"}
+{"name": "현대맨숀", "gu": "용산", "claim": "built_year", "value": 1974, "grade": "fact", "source": "public_record"}
+{"name": "동부센트레빌", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 27.1, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 2, "area_m2": 101.0}
+{"name": "동부센트레빌", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 15.87, "jeonse_median_eok": 11.23, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 17, "area_m2": 101.0}
+{"name": "동부센트레빌", "gu": "용산", "claim": "annual_trade_count", "value": 3.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "동부센트레빌", "gu": "용산", "claim": "units", "value": 309, "grade": "fact", "source": "public_record"}
+{"name": "동부센트레빌", "gu": "용산", "claim": "built_year", "value": 2001, "grade": "fact", "source": "public_record"}
+{"name": "용산파크자이(주상복합)", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 26.35, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 123.0}
+{"name": "용산파크자이(주상복합)", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 15.01, "jeonse_median_eok": 11.34, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 123.0}
+{"name": "용산파크자이(주상복합)", "gu": "용산", "claim": "annual_trade_count", "value": 7.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "용산파크자이(주상복합)", "gu": "용산", "claim": "units", "value": 310, "grade": "fact", "source": "public_record"}
+{"name": "용산파크자이(주상복합)", "gu": "용산", "claim": "built_year", "value": 2005, "grade": "fact", "source": "public_record"}
+{"name": "현대한강", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 25.8, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 85.0}
+{"name": "현대한강", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 18.77, "jeonse_median_eok": 7.03, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 39, "area_m2": 85.0}
+{"name": "현대한강", "gu": "용산", "claim": "annual_trade_count", "value": 5.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "현대한강", "gu": "용산", "claim": "units", "value": 516, "grade": "fact", "source": "public_record"}
+{"name": "현대한강", "gu": "용산", "claim": "built_year", "value": 1997, "grade": "fact", "source": "public_record"}
+{"name": "용산더프라임(주상복합)", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 24.8, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 6, "area_m2": 143.0}
+{"name": "용산더프라임(주상복합)", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 24.1, "p75": 25.35, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 6, "area_m2": 143.0}
+{"name": "용산더프라임(주상복합)", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 10.8, "jeonse_median_eok": 14.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 9, "area_m2": 143.0}
+{"name": "용산더프라임(주상복합)", "gu": "용산", "claim": "annual_trade_count", "value": 21.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "용산더프라임(주상복합)", "gu": "용산", "claim": "units", "value": 559, "grade": "fact", "source": "public_record"}
+{"name": "용산더프라임(주상복합)", "gu": "용산", "claim": "built_year", "value": 2014, "grade": "fact", "source": "public_record"}
+{"name": "한남힐스테이트", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 24.75, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 4, "area_m2": 85.0}
+{"name": "한남힐스테이트", "gu": "용산", "claim": "recent3m_vs_prior9m_median_change_pct", "value": 11.2, "direction": "▲", "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 4, "area_m2": 85.0}
+{"name": "한남힐스테이트", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 16.45, "jeonse_median_eok": 8.3, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 6, "area_m2": 85.0}
+{"name": "한남힐스테이트", "gu": "용산", "claim": "annual_trade_count", "value": 5.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "한남힐스테이트", "gu": "용산", "claim": "units", "value": 283, "grade": "fact", "source": "public_record"}
+{"name": "한남힐스테이트", "gu": "용산", "claim": "built_year", "value": 2003, "grade": "fact", "source": "public_record"}
+{"name": "한가람", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 24.25, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 26, "area_m2": 60.0}
+{"name": "한가람", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 23.73, "p75": 24.99, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 26, "area_m2": 60.0}
+{"name": "한가람", "gu": "용산", "claim": "recent3m_vs_prior9m_median_change_pct", "value": -2.5, "direction": "▼", "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 26, "area_m2": 60.0}
+{"name": "한가람", "gu": "용산", "claim": "position_in_52w_range_pct", "value": 78, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 26, "area_m2": 60.0}
+{"name": "한가람", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 17.25, "jeonse_median_eok": 7.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 99, "area_m2": 60.0}
+{"name": "한가람", "gu": "용산", "claim": "annual_trade_count", "value": 45.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "한가람", "gu": "용산", "claim": "units", "value": 2036, "grade": "fact", "source": "public_record"}
+{"name": "한가람", "gu": "용산", "claim": "built_year", "value": 1998, "grade": "fact", "source": "public_record"}
+{"name": "강촌", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 23.7, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 11, "area_m2": 59.0}
+{"name": "강촌", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 23.0, "p75": 24.25, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 11, "area_m2": 59.0}
+{"name": "강촌", "gu": "용산", "claim": "recent3m_vs_prior9m_median_change_pct", "value": 1.5, "direction": "▲", "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 11, "area_m2": 59.0}
+{"name": "강촌", "gu": "용산", "claim": "position_in_52w_range_pct", "value": 77, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 11, "area_m2": 59.0}
+{"name": "강촌", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 17.4, "jeonse_median_eok": 6.3, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 36, "area_m2": 59.0}
+{"name": "강촌", "gu": "용산", "claim": "annual_trade_count", "value": 28.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "강촌", "gu": "용산", "claim": "units", "value": 1001, "grade": "fact", "source": "public_record"}
+{"name": "강촌", "gu": "용산", "claim": "built_year", "value": 1998, "grade": "fact", "source": "public_record"}
+{"name": "용산파크e-편한세상", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 22.73, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 4, "area_m2": 113.5}
+{"name": "용산파크e-편한세상", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 13.19, "jeonse_median_eok": 9.54, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 2, "area_m2": 113.5}
+{"name": "용산파크e-편한세상", "gu": "용산", "claim": "annual_trade_count", "value": 6.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "용산파크e-편한세상", "gu": "용산", "claim": "units", "value": 146, "grade": "fact", "source": "public_record"}
+{"name": "용산파크e-편한세상", "gu": "용산", "claim": "built_year", "value": 2007, "grade": "fact", "source": "public_record"}
+{"name": "점보", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 22.55, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 2, "area_m2": 177.5}
+{"name": "점보", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 12.05, "jeonse_median_eok": 10.5, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 7, "area_m2": 177.5}
+{"name": "점보", "gu": "용산", "claim": "annual_trade_count", "value": 2.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "점보", "gu": "용산", "claim": "units", "value": 144, "grade": "fact", "source": "public_record"}
+{"name": "점보", "gu": "용산", "claim": "built_year", "value": 1974, "grade": "fact", "source": "public_record"}
+{"name": "효창파크푸르지오", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 21.45, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 8, "area_m2": 84.5}
+{"name": "효창파크푸르지오", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 20.95, "p75": 21.73, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 8, "area_m2": 84.5}
+{"name": "효창파크푸르지오", "gu": "용산", "claim": "recent3m_vs_prior9m_median_change_pct", "value": -0.7, "direction": "▼", "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 8, "area_m2": 84.5}
+{"name": "효창파크푸르지오", "gu": "용산", "claim": "position_in_52w_range_pct", "value": 59, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 8, "area_m2": 84.5}
+{"name": "효창파크푸르지오", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 12.25, "jeonse_median_eok": 9.2, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 19, "area_m2": 84.5}
+{"name": "효창파크푸르지오", "gu": "용산", "claim": "annual_trade_count", "value": 13.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "효창파크푸르지오", "gu": "용산", "claim": "units", "value": 307, "grade": "fact", "source": "public_record"}
+{"name": "효창파크푸르지오", "gu": "용산", "claim": "built_year", "value": 2010, "grade": "fact", "source": "public_record"}
+{"name": "북한강(성원)", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 21.4, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 10, "area_m2": 59.5}
+{"name": "북한강(성원)", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 20.44, "p75": 21.98, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 10, "area_m2": 59.5}
+{"name": "북한강(성원)", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 15.82, "jeonse_median_eok": 5.58, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 46, "area_m2": 59.5}
+{"name": "북한강(성원)", "gu": "용산", "claim": "annual_trade_count", "value": 10.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "북한강(성원)", "gu": "용산", "claim": "units", "value": 340, "grade": "fact", "source": "public_record"}
+{"name": "북한강(성원)", "gu": "용산", "claim": "built_year", "value": 2001, "grade": "fact", "source": "public_record"}
+{"name": "용산롯데캐슬센터포레", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 20.4, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 4, "area_m2": 60.0}
+{"name": "용산롯데캐슬센터포레", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 12.0, "jeonse_median_eok": 8.4, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 19, "area_m2": 60.0}
+{"name": "용산롯데캐슬센터포레", "gu": "용산", "claim": "annual_trade_count", "value": 8.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "용산롯데캐슬센터포레", "gu": "용산", "claim": "units", "value": 478, "grade": "fact", "source": "public_record"}
+{"name": "용산롯데캐슬센터포레", "gu": "용산", "claim": "built_year", "value": 2019, "grade": "fact", "source": "public_record"}
+{"name": "대림", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 19.7, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 59.0}
+{"name": "대림", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 15.0, "jeonse_median_eok": 4.7, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 41, "area_m2": 59.0}
+{"name": "대림", "gu": "용산", "claim": "annual_trade_count", "value": 5.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "대림", "gu": "용산", "claim": "units", "value": 638, "grade": "fact", "source": "public_record"}
+{"name": "대림", "gu": "용산", "claim": "built_year", "value": 1994, "grade": "fact", "source": "public_record"}
+{"name": "센트레빌아스테리움서울(주상복합)", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 18.34, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 6, "area_m2": 131.0}
+{"name": "센트레빌아스테리움서울(주상복합)", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 18.15, "p75": 18.84, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 6, "area_m2": 131.0}
+{"name": "센트레빌아스테리움서울(주상복합)", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 7.84, "jeonse_median_eok": 10.5, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 9, "area_m2": 131.0}
+{"name": "센트레빌아스테리움서울(주상복합)", "gu": "용산", "claim": "annual_trade_count", "value": 9.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "센트레빌아스테리움서울(주상복합)", "gu": "용산", "claim": "units", "value": 278, "grade": "fact", "source": "public_record"}
+{"name": "센트레빌아스테리움서울(주상복합)", "gu": "용산", "claim": "built_year", "value": 2013, "grade": "fact", "source": "public_record"}
+{"name": "남산대림", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 18.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 4, "area_m2": 60.0}
+{"name": "남산대림", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 12.25, "jeonse_median_eok": 5.75, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 13, "area_m2": 60.0}
+{"name": "남산대림", "gu": "용산", "claim": "annual_trade_count", "value": 9.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "남산대림", "gu": "용산", "claim": "units", "value": 400, "grade": "fact", "source": "public_record"}
+{"name": "남산대림", "gu": "용산", "claim": "built_year", "value": 1994, "grade": "fact", "source": "public_record"}
+{"name": "용산KCC웰츠타워(주상복합)", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 17.23, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 8, "area_m2": 84.0}
+{"name": "용산KCC웰츠타워(주상복합)", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 16.8, "p75": 17.66, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 8, "area_m2": 84.0}
+{"name": "용산KCC웰츠타워(주상복합)", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 8.43, "jeonse_median_eok": 8.8, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 24, "area_m2": 84.0}
+{"name": "용산KCC웰츠타워(주상복합)", "gu": "용산", "claim": "annual_trade_count", "value": 10.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "용산KCC웰츠타워(주상복합)", "gu": "용산", "claim": "units", "value": 232, "grade": "fact", "source": "public_record"}
+{"name": "용산KCC웰츠타워(주상복합)", "gu": "용산", "claim": "built_year", "value": 2015, "grade": "fact", "source": "public_record"}
+{"name": "용산데시앙포레", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 17.1, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 5, "area_m2": 60.0}
+{"name": "용산데시앙포레", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 17.0, "p75": 17.15, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 5, "area_m2": 60.0}
+{"name": "용산데시앙포레", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 9.6, "jeonse_median_eok": 7.5, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 35, "area_m2": 60.0}
+{"name": "용산데시앙포레", "gu": "용산", "claim": "annual_trade_count", "value": 11.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "용산데시앙포레", "gu": "용산", "claim": "units", "value": 384, "grade": "fact", "source": "public_record"}
+{"name": "용산데시앙포레", "gu": "용산", "claim": "built_year", "value": 2022, "grade": "fact", "source": "public_record"}
+{"name": "리버힐삼성", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 15.09, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 14, "area_m2": 59.5}
+{"name": "리버힐삼성", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 14.66, "p75": 15.57, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 14, "area_m2": 59.5}
+{"name": "리버힐삼성", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 9.39, "jeonse_median_eok": 5.7, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 48, "area_m2": 59.5}
+{"name": "리버힐삼성", "gu": "용산", "claim": "annual_trade_count", "value": 29.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "리버힐삼성", "gu": "용산", "claim": "units", "value": 1102, "grade": "fact", "source": "public_record"}
+{"name": "리버힐삼성", "gu": "용산", "claim": "built_year", "value": 2001, "grade": "fact", "source": "public_record"}
+{"name": "풍전", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 14.55, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 2, "area_m2": 76.5}
+{"name": "풍전", "gu": "용산", "claim": "annual_trade_count", "value": 4.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "풍전", "gu": "용산", "claim": "units", "value": 138, "grade": "fact", "source": "public_record"}
+{"name": "풍전", "gu": "용산", "claim": "built_year", "value": 1971, "grade": "fact", "source": "public_record"}
+{"name": "동원베네스트", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 14.41, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 85.0}
+{"name": "동원베네스트", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 7.76, "jeonse_median_eok": 6.65, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 16, "area_m2": 85.0}
+{"name": "동원베네스트", "gu": "용산", "claim": "annual_trade_count", "value": 3.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "동원베네스트", "gu": "용산", "claim": "units", "value": 103, "grade": "fact", "source": "public_record"}
+{"name": "동원베네스트", "gu": "용산", "claim": "built_year", "value": 2005, "grade": "fact", "source": "public_record"}
+{"name": "강변삼성스위트", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 13.81, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 6, "area_m2": 60.0}
+{"name": "강변삼성스위트", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 11.68, "p75": 15.03, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 6, "area_m2": 60.0}
+{"name": "강변삼성스위트", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 8.06, "jeonse_median_eok": 5.75, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 19, "area_m2": 60.0}
+{"name": "강변삼성스위트", "gu": "용산", "claim": "annual_trade_count", "value": 8.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "강변삼성스위트", "gu": "용산", "claim": "units", "value": 300, "grade": "fact", "source": "public_record"}
+{"name": "강변삼성스위트", "gu": "용산", "claim": "built_year", "value": 1999, "grade": "fact", "source": "public_record"}
+{"name": "리버탑", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 13.25, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 2, "area_m2": 59.5}
+{"name": "리버탑", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 7.85, "jeonse_median_eok": 5.4, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 59.5}
+{"name": "리버탑", "gu": "용산", "claim": "annual_trade_count", "value": 5.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "리버탑", "gu": "용산", "claim": "units", "value": 119, "grade": "fact", "source": "public_record"}
+{"name": "리버탑", "gu": "용산", "claim": "built_year", "value": 2001, "grade": "fact", "source": "public_record"}
+{"name": "한강타운", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 12.9, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 11, "area_m2": 59.5}
+{"name": "한강타운", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 12.15, "p75": 13.22, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 11, "area_m2": 59.5}
+{"name": "한강타운", "gu": "용산", "claim": "recent3m_vs_prior9m_median_change_pct", "value": 8.6, "direction": "▲", "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 11, "area_m2": 59.5}
+{"name": "한강타운", "gu": "용산", "claim": "position_in_52w_range_pct", "value": 78, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 11, "area_m2": 59.5}
+{"name": "한강타운", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 8.25, "jeonse_median_eok": 4.65, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 20, "area_m2": 59.5}
+{"name": "한강타운", "gu": "용산", "claim": "annual_trade_count", "value": 12.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "한강타운", "gu": "용산", "claim": "units", "value": 289, "grade": "fact", "source": "public_record"}
+{"name": "한강타운", "gu": "용산", "claim": "built_year", "value": 2001, "grade": "fact", "source": "public_record"}
+{"name": "시범", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 11.3, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 13, "area_m2": 59.5}
+{"name": "시범", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 10.8, "p75": 11.9, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 13, "area_m2": 59.5}
+{"name": "시범", "gu": "용산", "claim": "recent3m_vs_prior9m_median_change_pct", "value": 12.3, "direction": "▲", "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 13, "area_m2": 59.5}
+{"name": "시범", "gu": "용산", "claim": "position_in_52w_range_pct", "value": 92, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 13, "area_m2": 59.5}
+{"name": "시범", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 9.5, "jeonse_median_eok": 1.8, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 59.5}
+{"name": "시범", "gu": "용산", "claim": "annual_trade_count", "value": 15.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "시범", "gu": "용산", "claim": "units", "value": 190, "grade": "fact", "source": "public_record"}
+{"name": "시범", "gu": "용산", "claim": "built_year", "value": 1970, "grade": "fact", "source": "public_record"}
+{"name": "후암미주", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 10.1, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 12, "area_m2": 62.5}
+{"name": "후암미주", "gu": "용산", "claim": "transaction_iqr_eok", "p25": 9.99, "p75": 10.8, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 12, "area_m2": 62.5}
+{"name": "후암미주", "gu": "용산", "claim": "recent3m_vs_prior9m_median_change_pct", "value": 8.0, "direction": "▲", "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 12, "area_m2": 62.5}
+{"name": "후암미주", "gu": "용산", "claim": "position_in_52w_range_pct", "value": 87, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 12, "area_m2": 62.5}
+{"name": "후암미주", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 6.9, "jeonse_median_eok": 3.2, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 15, "area_m2": 62.5}
+{"name": "후암미주", "gu": "용산", "claim": "annual_trade_count", "value": 12.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "후암미주", "gu": "용산", "claim": "units", "value": 226, "grade": "fact", "source": "public_record"}
+{"name": "후암미주", "gu": "용산", "claim": "built_year", "value": 1980, "grade": "fact", "source": "public_record"}
+{"name": "한강로대우아이빌(주상복합)", "gu": "용산", "claim": "recent_transaction_median_eok", "value": 3.8, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 3, "area_m2": 32.5}
+{"name": "한강로대우아이빌(주상복합)", "gu": "용산", "claim": "sale_jeonse_gap_eok", "value": 1.1, "jeonse_median_eok": 2.7, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07", "n": 9, "area_m2": 32.5}
+{"name": "한강로대우아이빌(주상복합)", "gu": "용산", "claim": "annual_trade_count", "value": 3.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "한강로대우아이빌(주상복합)", "gu": "용산", "claim": "units", "value": 110, "grade": "fact", "source": "public_record"}
+{"name": "한강로대우아이빌(주상복합)", "gu": "용산", "claim": "built_year", "value": 2004, "grade": "fact", "source": "public_record"}
+{"name": "삼각", "gu": "용산", "claim": "annual_trade_count", "value": 3.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "삼각", "gu": "용산", "claim": "units", "value": 130, "grade": "fact", "source": "public_record"}
+{"name": "삼각", "gu": "용산", "claim": "built_year", "value": 1970, "grade": "fact", "source": "public_record"}
+{"name": "세방리버하이빌", "gu": "용산", "claim": "annual_trade_count", "value": 1.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "세방리버하이빌", "gu": "용산", "claim": "units", "value": 176, "grade": "fact", "source": "public_record"}
+{"name": "세방리버하이빌", "gu": "용산", "claim": "built_year", "value": 2005, "grade": "fact", "source": "public_record"}
+{"name": "아스테리움용산(주상복합)", "gu": "용산", "claim": "annual_trade_count", "value": 1.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "아스테리움용산(주상복합)", "gu": "용산", "claim": "units", "value": 128, "grade": "fact", "source": "public_record"}
+{"name": "아스테리움용산(주상복합)", "gu": "용산", "claim": "built_year", "value": 2012, "grade": "fact", "source": "public_record"}
+{"name": "효창한신", "gu": "용산", "claim": "annual_trade_count", "value": 1.0, "grade": "fact", "source": "MOLIT_RTMS_public", "asof": "2026-12-07"}
+{"name": "효창한신", "gu": "용산", "claim": "units", "value": 120, "grade": "fact", "source": "public_record"}
+{"name": "효창한신", "gu": "용산", "claim": "built_year", "value": 1987, "grade": "fact", "source": "public_record"}
