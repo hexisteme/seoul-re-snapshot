@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10",
+ "asof": "2026-12-12",
  "stale_days": 60,
  "rules": [
   {
@@ -203,9 +203,20 @@
  ],
  "watch": {
   "confirmed_through": "2026-12-10",
-  "last_scan": "2026-12-10",
+  "last_scan": "2026-12-12",
   "last_ok": true,
   "source": "금융위원회 보도자료 · 국토교통부 정책뉴스(정책브리핑)",
-  "pending": []
+  "pending": [
+   {
+    "title": "2026년 11월 가계대출 동향(잠정) 및 ｢가계부채 점검회의｣ 개최",
+    "url": "https://www.fsc.go.kr/no010101/88341",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "title": "주택공급 통합지원센터 개소‧민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
+    "url": "https://www.fsc.go.kr/no010101/88344",
+    "first_seen": "2026-12-12"
+   }
+  ]
  }
 }
