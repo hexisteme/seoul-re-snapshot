@@ -29,12 +29,12 @@
 {"claim": "monthly_gu_change", "gu": "중랑", "median_base_eok": 7.5, "median_cur_eok": 7.52, "delta_pct": 0.3, "delta_median_pct": 0.0, "n_pairs": 28, "n_delta": 18, "n_valid": 18, "median_basis": "valid_pairs", "grade": "fact", "source": "MOLIT_RTMS_public", "base": "2026-09-06", "asof": "2026-09-27"}
 {"claim": "price_band_migration", "name": "현대1차", "gu": "강서", "area_m2": 84.5, "from": "10~15억", "to": "10억 미만", "base_eok": 10.45, "cur_eok": 9.9, "n": 33, "n_base": 33, "grade": "fact", "source": "MOLIT_RTMS_public", "base": "2026-09-06", "asof": "2026-09-27"}
 {"claim": "price_band_migration", "name": "당산삼성2차", "gu": "영등포", "area_m2": 85.0, "from": "15~20억", "to": "10~15억", "base_eok": 15.05, "cur_eok": 14.81, "n": 10, "n_base": 10, "grade": "fact", "source": "MOLIT_RTMS_public", "base": "2026-09-06", "asof": "2026-09-27"}
-{"claim": "monthly_gongsi_multiple_band", "band": "10억 미만", "n": 235, "median_multiple": 1.69}
-{"claim": "monthly_gongsi_multiple_band", "band": "10~15억", "n": 151, "median_multiple": 1.67}
-{"claim": "monthly_gongsi_multiple_band", "band": "15~20억", "n": 90, "median_multiple": 1.6}
-{"claim": "monthly_gongsi_multiple_band", "band": "20억 이상", "n": 78, "median_multiple": 1.5}
-{"claim": "monthly_area_spread_band", "band": "10억 미만", "n": 79, "median_spread_pct": 19.5}
-{"claim": "monthly_area_spread_band", "band": "10~15억", "n": 64, "median_spread_pct": 25.8}
-{"claim": "monthly_area_spread_band", "band": "15~20억", "n": 32, "median_spread_pct": 24.1}
-{"claim": "monthly_area_spread_band", "band": "20억 이상", "n": 29, "median_spread_pct": 21.0}
+{"claim": "monthly_gongsi_multiple_band", "band": "10억 미만", "n": 235, "median_multiple": 1.69, "source": "MOLIT_RTMS_public + 공동주택 공시가격"}
+{"claim": "monthly_gongsi_multiple_band", "band": "10~15억", "n": 151, "median_multiple": 1.67, "source": "MOLIT_RTMS_public + 공동주택 공시가격"}
+{"claim": "monthly_gongsi_multiple_band", "band": "15~20억", "n": 90, "median_multiple": 1.6, "source": "MOLIT_RTMS_public + 공동주택 공시가격"}
+{"claim": "monthly_gongsi_multiple_band", "band": "20억 이상", "n": 78, "median_multiple": 1.5, "source": "MOLIT_RTMS_public + 공동주택 공시가격"}
+{"claim": "monthly_area_spread_band", "band": "10억 미만", "n": 79, "median_spread_pct": 19.5, "source": "MOLIT_RTMS_public"}
+{"claim": "monthly_area_spread_band", "band": "10~15억", "n": 64, "median_spread_pct": 25.8, "source": "MOLIT_RTMS_public"}
+{"claim": "monthly_area_spread_band", "band": "15~20억", "n": 32, "median_spread_pct": 24.1, "source": "MOLIT_RTMS_public"}
+{"claim": "monthly_area_spread_band", "band": "20억 이상", "n": 29, "median_spread_pct": 21.0, "source": "MOLIT_RTMS_public"}
 {"claim": "monthly_macro_context", "asof": "2026-09-27", "n_cycles": 6, "lines": ["기준금리 3.00%(2026-08-27 변경) — 진행 중인 인상사이클: 시작 2026-07-16(2.50%→2.75%), 인상 2회·누적 +50bp", "한국은행 기준금리 3.00%(2026-08-27) · 직전 대비 +0.25%p(직전 2.75%) · 1년 전 대비 +0.50%p(1년 전 2.50%) · 다음 발표 2026-10-22 한국은행 금통위 기준금리 결정", "국고채 10년(월평균, OECD 경유) 4.29%(2026-08-01) · 직전 대비 +0.10%p(직전 4.18%) · 1년 전 대비 +1.47%p(1년 전 2.81%)", "미 연방기금 목표범위 3.75~4.00%(2026-09-26) · 직전 대비 +0.25%p(직전 3.75%) · 1년 전 대비 -0.25%p(1년 전 4.25%) · 다음 발표 2026-10-29 미 FOMC 정책금리 결정(한국시간 발표일)"], "stat_lines": ["과거 인상사이클 시작 6개월 후 국고채 10년(월평균): 일관된 패턴 없음(완료 사이클 5회 대조)", "과거 인상사이클 시작 12개월 후 국고채 10년(월평균): 일관된 패턴 없음(완료 사이클 5회 대조)"], "sources": [{"label": "한국은행 기준금리", "source": "한국은행 기준금리 추이(bok.or.kr)", "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643", "date": "2026-08-27"}, {"label": "국고채 10년(월평균, OECD 경유)", "source": "FRED IRLTLT01KRM156N", "url": "https://fred.stlouisfed.org/series/IRLTLT01KRM156N", "date": "2000-10-01~2026-08-01"}, {"label": "미 연방기금 목표범위", "source": "FRED DFEDTARU", "url": "https://fred.stlouisfed.org/series/DFEDTARU", "date": "2026-09-26"}, {"label": "미 연방기금 목표범위 하단", "source": "FRED DFEDTARL", "url": "https://fred.stlouisfed.org/series/DFEDTARL", "date": "2026-09-26"}], "grade": "fact", "source": "BOK/FRED/네이버금융(macro 스냅샷)", "site_only": false}
