@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "stale_days": 60,
  "rules": [
   {
@@ -203,7 +203,7 @@
  ],
  "watch": {
   "confirmed_through": "2026-12-10",
-  "last_scan": "2026-12-23",
+  "last_scan": "2026-12-24",
   "last_ok": true,
   "source": "금융위원회 보도자료 · 국토교통부 정책뉴스(정책브리핑)",
   "pending": [
